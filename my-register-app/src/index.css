@@ -1,0 +1,151 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+   font-family: "Montserrat", sans-serif;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: maroon;
+}
+#root{
+  max-width: 100%;
+  padding: 0 0.6rem;
+
+}
+.login-container{
+
+  background: white;
+  padding: 2rem 1.5rem;
+  max-width: 500px;
+  border-radius: 0.6rem;
+  margin: 0 auto;
+}
+.social-container .social-button .social-icon{
+  max-width: 100%;
+  height: auto;
+
+}
+.login-container .social-container{
+ display: flex;
+ gap: 1.31rem;
+ margin-bottom: 20px;
+
+}
+.social-container .social-button{
+  display: flex;
+  width: 100%;
+  gap: 0.81rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 0;
+  background: rgb(255, 255, 255);
+  border-color: rgb(255, 255, 255);
+  transition: 0.3 ease;
+}
+.login-container .form-title{
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 1.34rem;
+}
+.social-container .social-button:hover{
+  background: rgb(255, 255, 255);
+  border-color: rgb(196, 219, 209);
+
+}
+.login-form .input-wrapper{
+  position: relative;
+  margin-bottom: 15px;
+  height: 54px;
+  width: 100%;
+
+}
+.login-form .input-wrapper i:not(.eye-icon){
+  left: 0.9rem;
+  pointer-events: none;
+}
+.login-form .input-wrapper i.eye-icon{
+  display: none;
+right: 0.9rem;
+cursor: pointer;
+font-size:20px
+}
+.login-form .input-wrapper .input-field{
+  width: 100%;
+  height: 100%;
+  outline: none;
+  padding: 10px 0px 10px 40px;
+  font-size: 16px;
+  border: 1px solid rgb(126, 128, 129);
+  transition: 0.2s;
+  
+}
+.login-form .input-wrapper .input-field:valid ~ i.eye-icon{
+
+  display: block;
+}
+.login-form .input-wrapper i{
+  
+position: absolute;
+color: rgb(139, 68, 128);
+top: 50%;
+transform: translateY(-50%);
+}
+.login-form .separator{
+  
+padding: 10px 0 10px 0;
+  
+}
+.login-form .input-wrapper .input-field::placeholder{
+  color: rgb(145, 88, 136);
+}
+.login-form .input-wrapper .input-field:focus{
+    border-color: rgb(202, 120, 190);
+}
+.login-form .input-wrapper .input-field:focus ~ i{
+color: rgb(202, 120, 190);
+}
+ .login-form .login-button{
+  padding: 5px 15px 10px 5px;
+  margin-top: 6px;
+  width: 100%;
+  font-weight: 500;
+  font-size: 16px;
+  outline: none;
+  border: none;
+  border-radius: 12px;
+
+ }
+  .login-form .login-button:hover{
+  padding: 5px 15px 10px 5px;
+  background-color: brown;
+  color: aliceblue;
+  
+ }
+   .login-form .link-pass-reset{
+
+    margin: 5px 0 5px 0;
+   }
+      .login-form .signup-link{
+        margin: 5px 0 12px 0;
+        text-decoration: none;
+        font-weight: 500;
+      }
+      .login-form .signup-link a{
+        text-decoration: none;
+      }
+      .login-form .signup-link a:hover{
+        text-decoration: underline;
+      }
+      .login-container .social-container .separator span{
+       text-align: center;
+
+      }
